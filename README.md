@@ -5,7 +5,7 @@ research for 6G. This is the 6G companion to the
 [100 open-source 5G projects](https://github.com/ramrattle/100-opensource-5G-projects)
 list.
 
-**Last reviewed:** 6 November 2026
+**Last reviewed:** 19 December 2026
 
 > [!NOTE]
 > 6G is still a research field rather than a deployed standard. Inclusion here
@@ -13,6 +13,15 @@ list.
 > compliance, production readiness, or endorsement.
 
 ## What's new
+
+### December 2026
+
+- Added NVIDIA Aerial ISAC SDK, Propagon, Channels4World, the OCUDU dApp
+  Platform preview, and NIST 5G/6G Testbed Automation Tools.
+- Added SiGMA and the DFKI UAV-to-Ground CSI dataset to **Under review**: both
+  have public artifacts, but license/access terms could not be confirmed.
+- Updated ETSI OpenOP for Release 2, ns3-ntn-toolkit to v3.0.1, OpenNTN to
+  2.2.0, and Sionna to v2.2.1.
 
 ### November 2026
 
@@ -69,11 +78,13 @@ list.
 | Project | Focus | Resources |
 | --- | --- | --- |
 | **5G-MAG 6G AI Traffic Characterization Testbed** | Reproducible AI/LLM service-traffic experiments with network emulation, packet capture, and 60+ application/network metrics; developed to support 3GPP SA4 6G media-study contributions. | [Code](https://github.com/5G-MAG/6G-Testbed) · [License](https://github.com/5G-MAG/6G-Testbed/blob/main/LICENSE.md) |
-| **ETSI OpenOP** | Operator platform for telco-cloud federation and 6G experimentation. Release 1 was announced on 18 March 2026; code is Apache-licensed. | [Project](https://oop.etsi.org/) · [Release 1](https://oop.etsi.org/news/release-1/) · [License](https://oop.etsi.org/legal/code-license/) |
+| **ETSI OpenOP** | Operator platform for telco-cloud federation and 6G experimentation. Release 1 was announced on 18 March 2026; code is Apache-licensed. Release 2 adds Keycloak security, a Data Lab module, expanded CAMARA APIs, end-to-end operator federation, and a revamped Portal/AI² agent. | [Project](https://oop.etsi.org/) · [Release 1](https://oop.etsi.org/news/release-1/) · [License](https://oop.etsi.org/legal/code-license/) · [Release 2](https://www.etsi.org/newsroom/news/openop-release-2/) |
 | **6G-SANDBOX** | European experimentation platform for validating 6G technology across distributed testbeds. | [Project](https://6g-sandbox.eu/) · [GitHub organization](https://github.com/6G-SANDBOX) |
 | **OpenAirTwin** | Open-source digital twin for experimenting with wireless systems. | [Code](https://github.com/HKUOpenSource/OpenAirTwin) |
 | **6G Testbeds directory** | Community-maintained directory of 6G experimental facilities. | [Code/site](https://github.com/6G-RF/6G-Testbeds.github.io) |
 | **OCUDU** | Linux Foundation–hosted, permissively licensed CU/DU with a full L1/L2/L3 stack for 5G and beyond, originally seeded by the U.S. DoD FutureG office. Releases follow a six-month cadence; OCUDU 26.10 (October 2026) adds Release 17 NTN, 8T8R MIMO, multi-beam operation, and split 7.2b. GNU Radio joined the ecosystem foundation in September 2026. | [Project](https://ocudu.org/) · [Code](https://gitlab.com/ocudu/ocudu) · [GitHub mirror](https://github.com/ocudu/ocudu) · [Docs](https://github.com/ocudu/ocudu_docs) |
+| **OCUDU dApp Platform** | Open dApp framework and SDK from the OCUDU AI-RAN working group for real-time AI/sensing applications in the RAN, with 23 reference packages including neural receivers and ISAC. BSD-3-Clause-Clear; public preview. | [Code](https://gitlab.com/ocudu/work_groups/wg2_ai_ran/) |
+| **NIST 5G/6G Testbed Automation Tools** | Automation tooling for open-source 5G/6G testbeds, including disaggregated OCUDU deployments and interoperable OCUDU/Duranta/OSC setups (v1.81, December 2026). NIST software terms. | [Code](https://github.com/usnistgov/O-RAN-Testbed-Automation) |
 
 ## Datasets and channel models
 
@@ -83,26 +94,29 @@ list.
 | **DeepVerse 6G** | Digital replicas of DeepSense 6G scenarios, combining synchronized vision, LiDAR, radar, positioning, and wireless data. | [Dataset](https://deepverse6g.net/) |
 | **BUPTCMCC-6G-DataAI+** | Generative channel data for AI-native air-interface research, spanning mid-band, mmWave, THz, XL-MIMO, RIS, and industrial-IoT scenarios. | [Paper](https://arxiv.org/abs/2410.10839) |
 | **DeepMIMO** | DeepMIMOv4 toolchain and database of ray-tracing channel datasets for machine-learning research in wireless communications. | [Code](https://github.com/DeepMIMO/DeepMIMO) |
-| **OpenNTN** | University of Bremen extension of Sionna implementing the 3GPP TR 38.811 non-terrestrial-network channel models for satellite and aerial links; version 2 targets Sionna 2.x and PyTorch (`pip install openntn`). MIT and Apache-2.0. | [Code](https://github.com/ant-uni-bremen/OpenNTN) · [Paper](https://doi.org/10.1109/WSA65299.2025.11202820) |
+| **OpenNTN** | University of Bremen extension of Sionna implementing the 3GPP TR 38.811 non-terrestrial-network channel models for satellite and aerial links; version 2 targets Sionna 2.x and PyTorch (`pip install openntn`). Version 2.2.0 adds TR 38.811 rural S/Ka-band scenarios and NTN-TDL/CDL rural parameters. MIT and Apache-2.0. | [Code](https://github.com/ant-uni-bremen/OpenNTN) · [Paper](https://doi.org/10.1109/WSA65299.2025.11202820) |
 | **6G-LEADER Cross-Layer Dataset** | SNS JU 6G-LEADER dataset (6GL-CLD26_v2) of 23 indoor UAV missions over a disaggregated 5G O-RAN testbed, with synchronized UAV telemetry, RAN metrics, and application QoE for 6G AI-driven analytics. CC BY 4.0. | [Dataset](https://github.com/frpaolucci/6gl-cld26-v2) |
 | **WiWorld-RealData** | Real-world multimodal dataset for 6G wireless world models from BUPT: measured channel impulse responses at 3.7 GHz and 6.775 GHz aligned with multi-view and panoramic images, LiDAR, mmWave radar, and GNSS trajectories. The current public release covers one representative dual-band route. | [Dataset](https://scc.bupt.edu.cn/dataset-manage/datasets/44) · [DOI](https://doi.org/10.57760/sciencedb.40663) · [Paper](https://arxiv.org/abs/2606.24476) |
 | **6G Channel Estimation Dataset** | Synthetic channel-estimation dataset and experiments. | [Code](https://github.com/ocatak/6g-channel-estimation-dataset) |
+| **Propagon** | Open-source Python 6G channel-model simulator implementing 3GPP TR 38.901 (Rel-19) GSCM with spatially consistent drifting, plus sub-THz, RIS, near-field/XL-MIMO, NTN, and ISAC modules and optional GPU backends. Apache-2.0. | [Code](https://github.com/propagon/propagon) · [Docs](https://propagon.github.io/docs/) |
+| **Channels4World** | Environment-scale RF dataset and Python library for wireless foundation models: 100,000 outdoor scenes with ray-traced channel evaluations across billions of BS–UE pairs. Software Apache-2.0, data CC BY 4.0. | [Paper](https://arxiv.org/abs/2611.11428) · [Package](https://pypi.org/project/channels4world/) |
 
 ## Toolkits and digital twins
 
 | Project | Focus | Resources |
 | --- | --- | --- |
-| **Sionna** | GPU-accelerated, differentiable link-level simulation, ray tracing, and system-level wireless research (2.x release line since March 2026). | [Code](https://github.com/NVlabs/sionna) · [Documentation](https://nvlabs.github.io/sionna/) |
+| **Sionna** | GPU-accelerated, differentiable link-level simulation, ray tracing, and system-level wireless research (2.x release line since March 2026; v2.2.1, December 2026). | [Code](https://github.com/NVlabs/sionna) · [Documentation](https://nvlabs.github.io/sionna/) |
 | **NIST ORCHAV** | Scenario-driven orchestration of Sionna RT simulations, with reusable propagation frames, terminal/Python analysis, and interactive visualization of actors, paths, coverage, and metrics. | [Code](https://github.com/usnistgov/ORCHAV) · [Documentation](https://github.com/usnistgov/ORCHAV/tree/main/docs) · [License](https://github.com/usnistgov/ORCHAV/blob/main/LICENSE) |
 | **Sionna Research Kit** | Tutorials and reference workflows for AI-RAN prototyping with software-defined radios. | [Code](https://github.com/NVlabs/sionna-rk) · [Documentation](https://nvlabs.github.io/sionna/rk/) · [Tutorials](https://nvlabs.github.io/sionna/rk/tutorials/) |
 | **Aerial CUDA-Accelerated RAN** | GPU-accelerated 5G/6G physical-layer building blocks. | [Code](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) |
 | **Aerial Framework** | Components and examples for accelerated RAN development. | [Code](https://github.com/NVIDIA/aerial-framework) |
 | **Aerial Omniverse Digital Twin** | Site-specific digital-twin workflows for 6G and AI-RAN simulation. | [Code](https://github.com/NVIDIA/aerial-omniverse-digital-twin) |
 | **6GDetCom Simulator** | DETERMINISTIC6G (Horizon Europe) OMNeT++/INET framework for data-driven simulation of deterministic end-to-end communication, including logical 5G-TSN bridges. LGPL-3.0. | [Code](https://github.com/DETERMINISTIC6G/6GDetCom_Simulator) · [Project](https://deterministic6g.eu/) |
-| **ns3-ntn-toolkit** | ns-3.43-based platform for 6G non-terrestrial networks: LEO constellations, NR-NTN stacks, O-RAN control loops, THz links, and RL agents, with 90+ examples. GPL-2.0. | [Code](https://github.com/Muhammaduazir69/ns3-ntn-toolkit) |
+| **ns3-ntn-toolkit** | ns-3.49-based platform for 6G non-terrestrial networks with 5G-LENA v5.2: LEO constellations, NR-NTN stacks, O-RAN control loops, THz links, and RL agents across 14 modules, with browser-run examples/datasets. GPL-2.0. | [Code](https://github.com/Muhammaduazir69/ns3-ntn-toolkit) · [Site](https://6g-ntn.live/about) |
 | **NIST 5GNRad** | MATLAB ISAC link-level simulator that uses 5G NR positioning reference signals with a radar processing chain, including channels compliant with the 3GPP Release 19 TR 38.901 sensing extensions; used in 3GPP RAN1 ISAC evaluations. NIST public-domain license. | [Code](https://github.com/usnistgov/5GNRad) · [License](https://github.com/usnistgov/5GNRad/blob/main/license/license.md) |
 | **Tiny-Twin** | CPU-only, full-stack digital twin for NextG cellular networks built on OpenAirInterface, supporting split 7.2 and split 8 with no GPU or SDR hardware required. OAI Public License v1.1. | [Code](https://github.com/ucsdwcsng/Tiny_Twin) · [Paper](https://arxiv.org/abs/2601.08217) |
 | **6G-Bench** | Benchmark collection for evaluating AI-enabled 6G use cases. | [Code](https://github.com/maferrag/6G-Bench) |
+| **NVIDIA Aerial ISAC SDK** | GPU-accelerated ISAC sensing SDK from NVIDIA Aerial Sense: SRS I/Q range-Doppler processing, clutter suppression, multistatic tracking dApps, Sionna RT scenarios, and measured SRS datasets for 5G/6G sensing research. Apache-2.0 (dataset CC BY 4.0). | [Code](https://github.com/NVIDIA/aerial-isac-sdk) · [Docs](https://nvidia.github.io/aerial-isac-sdk/) |
 
 ## Research implementations
 
@@ -131,9 +145,11 @@ welcome.
 | --- | --- | --- |
 | **SimART** | Multimodal 6G ISAC simulation platform (ROS, Sionna ray tracing, digital-twin scenes); code is public, but no license was stated as of November 2026. | [Code](https://github.com/guchuanv-alt/SimART) · [Paper](https://arxiv.org/abs/2605.13309) |
 | **3GPP-Compliant ISAC Channel Simulator** | MATLAB implementation and calibration of the TR 38.901 (v19) ISAC channel model; code is visible, but the authors reserve all rights. | [Code](https://github.com/Putirf/Implementation-and-Calibration-of-3GPP-Compliant-ISAC-Channel-Model-Simulator) · [Paper](https://arxiv.org/abs/2606.07328) |
-| **Wireless World Model (WWM)** | Multimodal foundation model (JEPA-based) for spatiotemporal 6G channel prediction, beam management, and localization, trained on 800k+ ray-traced and prototype-measured samples; the authors plan to release code on GitHub and data on Zenodo after the paper is accepted. | [Paper](https://arxiv.org/abs/2603.25216) · [Planned code](https://github.com/Wireless-World-Model/WWM-V1) |
+| **Wireless World Model (WWM)** | Multimodal foundation model (JEPA-based) for spatiotemporal 6G channel prediction, beam management, and localization, trained on 800k+ ray-traced and prototype-measured samples; the authors plan to release code on GitHub and data on Zenodo after the paper is accepted; code/data not yet released as of December 2026. | [Paper](https://arxiv.org/abs/2603.25216) |
 | **Great-MCD** | Unreal Engine multimodal ISAC simulator (Great-X) and UAV dataset with aligned CSI, RGB, depth, LiDAR, and radar; the Apache-2.0 repository currently holds only a README, with no code or data yet. | [Repository](https://github.com/hkw-xg/Great-MCD) · [Paper](https://arxiv.org/abs/2507.08716) |
 | **Open6G+AI** | Northeastern University initiative (announced February 2026) to pre-integrate open RAN, core, and AI tooling for end-to-end 6G testing; a consolidated code release was not confirmed. | [Announcement](https://insi.northeastern.edu/news/northeastern-university-launches-open6gai-toward-an-open-source-ecosystem-to-accelerate-ai-powered-end-to-end-6g-wireless-networks/) |
+| **SiGMA** | 6G research pipeline with public code (November 2026), but no license stated and redistribution of parts requires rights-holder confirmation. | [Code](https://github.com/Trans-cending/SiGMA) · [Paper](https://arxiv.org/abs/2611.20665) |
+| **UAV-to-Ground CSI Dataset (DFKI/Open6GHub+)** | UAV-to-ground channel-state-information testbed/dataset (November 2026); linked repository requires sign-in/approval, so content and license could not be verified. | [Paper](https://arxiv.org/abs/2611.16644) |
 
 ## Contributing
 
